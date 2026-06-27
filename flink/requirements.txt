@@ -1,0 +1,5 @@
+apache-flink==1.19.0
+kafka-python>=2.0.2
+pydantic>=2.10.0
+structlog>=24.4.0
+python-dateutil>=2.9.0
